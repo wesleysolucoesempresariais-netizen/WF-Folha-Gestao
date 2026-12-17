@@ -131,6 +131,7 @@
   .choice strong{display:block; font-family:var(--font-display); font-weight:600; font-size:0.92rem;}
   .choice small{display:block; color:var(--ink-faint); font-size:0.8rem;}
   .choice:has(input:checked){border-color:var(--petrol); background:var(--petrol-tint);}
+  .choice:has(input:checked) small{color:var(--ink-soft);}
   .field label.periodo{display:flex; margin-bottom:0; font-family:var(--font-body); font-weight:400;}
   .field label.choice, .field label.check{display:flex; margin-bottom:0; font-family:var(--font-body); font-weight:400; font-size:0.92rem;}
   .choices.two{grid-template-columns:1fr 1fr;}
@@ -225,7 +226,7 @@
   .tipo.destaque{background:var(--brand); border-color:var(--brand); color:#fff;}
   .tipo.destaque .k{color:#C9DCE6;}
   .tipo.destaque p{color:#DCE8EE;}
-  .alerta{display:flex; gap:14px; align-items:flex-start; margin-top:18px; border-left:4px solid var(--petrol); background:var(--petrol-tint); padding:14px 16px; border-radius:0 var(--radius-s) var(--radius-s) 0; font-size:0.95rem;}
+  .alerta{display:flex; gap:14px; align-items:flex-start; margin-top:18px; border:1px solid color-mix(in srgb, var(--petrol) 35%, transparent); background:var(--petrol-tint); padding:14px 16px; border-radius:var(--radius-s); font-size:0.95rem;}
   .alerta svg{flex:none; width:22px; height:22px; color:var(--petrol); margin-top:1px;}
   .garantia{border:1px solid var(--border); border-radius:var(--radius-m); padding:20px; background:var(--surface);}
   .garantia .n{font-family:var(--font-display); font-weight:800; font-size:1.6rem; color:var(--petrol); line-height:1;} /* o aço dava 2,35:1 no modo claro */
